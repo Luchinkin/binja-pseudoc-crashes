@@ -1,0 +1,13 @@
+EXPORTS
+    deref_500
+    deref_2000
+    deref_6000
+    deref_15000
+    arith_500
+    arith_2000
+    arith_9000
+    cond_500
+    cond_2000
+    cond_6000
+    sink
+    struct_init

@@ -1,0 +1,18 @@
+EXPORTS
+    imp_sbb
+    imp_add
+    imp_mov
+    imp_movreg
+    imp_xor
+    imp_neg
+    imp_test
+    imp_cmp
+    imp_store
+    imp_adc
+    imp_ax16
+    imp_al8
+    imp_load32
+    imp_q_add
+    imp_q_shr
+    impfn_add
+    impfn_sbb

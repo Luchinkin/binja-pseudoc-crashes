@@ -1,0 +1,14 @@
+EXPORTS
+    target_fn
+    data_sbb
+    data_add
+    const_sbb
+    const_add
+    const_ax16
+    constfn_sbb
+    constfn_add
+    bss_sbb
+    lea_data_sbb
+    lea_code_add
+    lea_code_sbb
+    imm64_sbb
